@@ -14,3 +14,6 @@ These areas became the first and second form text fields, with their own recordi
 I didn't use parts of this tutorial that were related to saving notes, as these form fields were processed individually.
 
 [Coding shiksha's speech to text note app](https://codingshiksha.com/javascript/javascript-speech-to-text-notes-app-using-web-speech-api-full-project/)
+
+## Azure deployment
+For my deployment of the application I used the Microsoft quickstart for [Flask applications](https://docs.microsoft.com/en-us/azure/app-service/quickstart-python?tabs=flask%2Cwindows%2Cazure-portal%2Cterminal-bash%2Cvscode-deploy%2Cdeploy-instructions-azportal%2Cdeploy-instructions-zip-azcli) during which I used Postman for sending the files.
