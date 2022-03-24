@@ -1,7 +1,7 @@
 # Used sources
 
 ## Dutch rhyming API
-I used Fonolog's ['Rijmwoordenboek'] (https://github.com/fonolog/rijmwoordenboek). 
+I used Fonolog's ['Rijmwoordenboek'](https://github.com/fonolog/rijmwoordenboek). 
 
 The words and phonetic transcriptions that this rhyming dictionary uses are from the [CELEX database](http://celex.mpi.nl/).
 As Fonolog states 
